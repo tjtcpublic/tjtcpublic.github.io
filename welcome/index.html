@@ -7,11 +7,47 @@
       name="description"
       content="TypeScript と Vite で作った、サンプルです。"
     />
-    <meta name="theme-color" content="#f5f7fb" />
+    <meta name="theme-color" content="#000000" />
     <title>Welcome | TypeScript + Vite</title>
+    <link rel="stylesheet" href="./src/style.css" />
   </head>
   <body>
-    <div id="app"></div>
+    <div id="app">
+      <main class="page">
+        <section class="welcome-card" aria-labelledby="welcome-title">
+          <div class="brand">
+            <span class="brand-mark" aria-hidden="true">W</span>
+            <span>はじめての一歩</span>
+          </div>
+
+          <p class="eyebrow">A tiny TypeScript + Vite sample</p>
+          <h1 id="welcome-title">Welcome<span class="accent">.</span></h1>
+          <p class="intro">
+            TypeScript と Vite で作った、サンプルページです。<br />
+            ここから自由にカスタマイズしてみましょう。
+          </p>
+
+          <div class="feature-list" aria-label="このサンプルの構成">
+            <span class="feature"><span class="feature-dot typescript"></span>TypeScript</span>
+            <span class="feature"><span class="feature-dot vite"></span>Vite</span>
+            <span class="feature"><span class="feature-dot pages"></span>GitHub Pages</span>
+          </div>
+
+          <div class="counter-panel">
+            <div>
+              <p class="counter-label">クリックカウンター</p>
+              <p class="counter-hint">ボタンを押して試してみてください</p>
+            </div>
+            <button class="counter-button" type="button" aria-label="クリック回数: 0">
+              <span class="counter-value" aria-live="polite">0</span>
+              <span aria-hidden="true">+</span>
+            </button>
+          </div>
+
+          <p class="footer-note">小さく始めて、少しずつ育てよう。</p>
+        </section>
+      </main>
+    </div>
     <script type="module" src="/src/main.ts"></script>
   </body>
 </html>

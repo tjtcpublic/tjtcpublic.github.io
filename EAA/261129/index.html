@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="写真と解説で楽しむ星空ガイドです。"
+    />
+    <meta name="theme-color" content="#07111f" />
+    <title>星空ガイド</title>
+  </head>
+  <body>
+    <main class="page">
+      <header class="page-header">
+        <p class="eyebrow">EAA 星空ガイド</p>
+        <h1>夜空の星を見分けよう</h1>
+        <p class="intro">写真と解説で、夜空に見える星や星座を紹介します。</p>
+      </header>
+      <p id="status" class="status" role="status" aria-live="polite">
+        読み込み中...
+      </p>
+      <section
+        id="document-list"
+        class="document-list"
+        aria-label="星空ガイド一覧"
+      ></section>
+    </main>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

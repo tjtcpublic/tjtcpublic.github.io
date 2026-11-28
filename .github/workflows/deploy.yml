@@ -1,4 +1,4 @@
-name: Deploy welcome to GitHub Pages
+name: Deploy sites to GitHub Pages
 
 on:
   push:
@@ -30,6 +30,14 @@ jobs:
       - name: Build site
         working-directory: welcome
         run: npm run build
+      - name: Build EAA guide
+        working-directory: EAA/261129
+        run: ../../welcome/node_modules/.bin/vite build
+      - name: Copy EAA guide data
+        run: |
+          mkdir -p welcome/pages/EAA/261129
+          cp EAA/261129/index.json welcome/pages/EAA/261129/
+          cp -R EAA/261129/01 EAA/261129/02 EAA/261129/03 EAA/261129/04 welcome/pages/EAA/261129/
       - name: Prepare Pages artifact
         working-directory: welcome
         run: mkdir -p pages/welcome && cp -R dist/. pages/welcome/

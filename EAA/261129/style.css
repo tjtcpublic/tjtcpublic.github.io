@@ -1,0 +1,165 @@
+:root {
+  font-family: "Noto Sans JP", "Yu Gothic", sans-serif;
+  color: #e8eef8;
+  background: #07111f;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  font-optical-sizing: auto;
+  font-weight: 400;
+
+  --surface: #101e30;
+  --muted: #a9b8cb;
+  --accent: #9dc8ff;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  margin: 0;
+  background:
+    radial-gradient(ellipse at 50% 0, rgb(41 77 119 / 30%), transparent 48rem),
+    #07111f;
+}
+
+.page {
+  width: min(100% - 40px, 1040px);
+  margin: 0 auto;
+  padding: clamp(40px, 8vw, 88px) 0;
+}
+
+.page-header {
+  margin-bottom: 42px;
+}
+
+.eyebrow {
+  margin: 0 0 12px;
+  color: var(--accent);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+}
+
+h1,
+h2,
+p {
+  overflow-wrap: anywhere;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 6vw, 3.5rem);
+  letter-spacing: 0.04em;
+}
+
+.intro {
+  margin: 16px 0 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.status {
+  min-height: 1.5em;
+  margin: 0 0 16px;
+  color: var(--muted);
+}
+
+.status--error {
+  color: #ffb4a9;
+}
+
+.document-list {
+  display: grid;
+  gap: 24px;
+}
+
+.guide-card {
+  display: flex;
+  overflow: hidden;
+  border: 1px solid rgb(196 216 242 / 12%);
+  border-radius: 18px;
+  background: var(--surface);
+  box-shadow: 0 16px 40px rgb(0 0 0 / 16%);
+}
+
+.guide-card--vertical {
+  flex-direction: column;
+}
+
+.guide-card--horizontal {
+  flex-direction: row;
+  align-items: stretch;
+}
+
+.guide-image {
+  display: block;
+  width: 100%;
+  object-fit: cover;
+  background: #14243a;
+}
+
+.guide-card--vertical .guide-image {
+  max-height: 560px;
+}
+
+.guide-card--horizontal .guide-image {
+  width: 42%;
+  min-height: 280px;
+  flex: 0 0 42%;
+}
+
+.guide-content {
+  min-width: 0;
+  padding: clamp(22px, 4vw, 36px);
+}
+
+.guide-content h2 {
+  margin: 0 0 18px;
+  color: #f5f8ff;
+  font-size: clamp(1.25rem, 3vw, 1.65rem);
+  line-height: 1.5;
+}
+
+.guide-description {
+  color: #c5d0df;
+  line-height: 1.9;
+}
+
+.guide-description p {
+  margin: 0;
+}
+
+.guide-description p + p {
+  margin-top: 12px;
+}
+
+@media (max-width: 640px) {
+  .page {
+    width: min(100% - 28px, 1040px);
+  }
+
+  .guide-card--horizontal {
+    flex-direction: column;
+  }
+
+  .guide-card--horizontal .guide-image {
+    width: 100%;
+    min-height: 0;
+    max-height: 360px;
+    flex-basis: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    transition-duration: 0.01ms !important;
+  }
+}
