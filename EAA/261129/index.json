@@ -26,24 +26,17 @@
         {
             "title": "カシオペヤ座と北極星",
             "image": "./03/03_cassiopeia_guide.jpg",
-            "layout": "horizontal",
+            "layout": "vertical",
             "description": ["カシオペヤ座は北の空に見えるW字型の星座です。",
                             "カシオペヤ座の近くに北の空の目印として知られている北極星があります。"]
         },
         {
             "title": "フォーマルハウトと土星",
-            "image": "./04/04_formalhaut_guide.jpg",
-            "layout": "horizontal",
+            "image": "./04/04_fomalhaut_guide.jpg",
+            "layout": "vertical",
             "description": ["フォーマルハウトは秋の夜空が見頃の星ではただ一つの一等星です。",
                             "例年はぽつんと一つだけ見える星ですが、ここ数年は土星が近くに見えます。",
                             "写真はフォーマルハウトと土星が並んで見える様子を撮影しました。"]
-        },
-        {
-            "title": "土星",
-            "image": "./04/sat.jpg",
-            "layout": "vertical",
-            "description": ["土星は太陽系の中で6番目に太陽から遠い惑星です。",
-                            "土星は環があることで有名で、望遠鏡で見ると環の様子がよくわかります。"]
         }
     ]
 }

@@ -78,6 +78,59 @@ h1 {
   gap: 24px;
 }
 
+.backdrop-page {
+  position: relative;
+  min-height: 100vh;
+  min-height: 100svh;
+  overflow: hidden;
+}
+
+.backdrop-slide {
+  position: relative;
+  display: flex;
+  min-height: 100vh;
+  min-height: 100svh;
+  flex-direction: column;
+  justify-content: flex-start;
+  overflow: hidden;
+  background-position: center;
+  background-size: cover;
+}
+
+.backdrop-description {
+  position: relative;
+  z-index: 1;
+  padding: clamp(28px, 6vh, 64px) clamp(24px, 7vw, 100px);
+  color: #f5f8ff;
+  font-size: clamp(1rem, 2.4vw, 1.4rem);
+  line-height: 1.9;
+  text-shadow: 0 2px 6px rgb(0 0 0 / 90%);
+}
+
+.backdrop-description p {
+  margin: 0;
+}
+
+.backdrop-status {
+  position: absolute;
+  z-index: 2;
+  top: 16px;
+  left: 20px;
+  max-width: calc(100% - 40px);
+  margin: 0;
+  padding: 8px 12px;
+  color: #e8eef8;
+  text-shadow: 0 2px 6px rgb(0 0 0 / 90%);
+}
+
+.backdrop-status:empty {
+  display: none;
+}
+
+.backdrop-status--error {
+  color: #ffb4a9;
+}
+
 .guide-card {
   display: flex;
   overflow: hidden;

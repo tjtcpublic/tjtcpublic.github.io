@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="画像を背景にして解説を下部に表示するローカルスライドショーです。"
+    />
+    <meta name="theme-color" content="#07111f" />
+    <title>星空ガイド 背景スライドショー</title>
+  </head>
+  <body>
+    <main class="backdrop-page">
+      <section
+        id="slide"
+        class="backdrop-slide"
+        aria-label="星空ガイドスライド"
+      ></section>
+      <p id="status" class="backdrop-status" role="status" aria-live="polite">
+        読み込み中...
+      </p>
+    </main>
+    <script type="module" src="./slides_back.ts"></script>
+  </body>
+</html>
